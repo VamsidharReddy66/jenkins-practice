@@ -1,0 +1,136 @@
+<story id="09d21479-5c32-4afb-a3aa-a99064098662" path="stories/login.story" title="Feature: Login Feature
+
+@smoke @critical @positive">
+<beforeSystemStorySteps>
+</beforeSystemStorySteps>
+<beforeUserStorySteps>
+</beforeUserStorySteps>
+<scenario id="556f54b2-88b8-48eb-be8a-a6ee82263dab" keyword="Scenario:" title="Valid Login">
+<examples keyword="Examples:">
+<step>Given user navigates to login page</step>
+<step>When user enters username &quot;tomsmith&quot; and password &quot;SuperSecretPassword!&quot;</step>
+<step>And user clicks on login button</step>
+<step>Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login</step>
+<step>Given user navigates to login page</step>
+<step>When user enters username &quot;&lt;username&gt;&quot; and password &quot;&lt;password&gt;&quot;</step>
+<step>And user clicks on login button</step>
+<step>Then user should see login error</step>
+<parameters>
+<names><name>username</name><name>password</name></names>
+<values><value>tomsmith</value><value>wrongPassword</value></values>
+<values><value>wrongUser</value><value>SuperSecretPassword!</value></values>
+<values><value>@smoke @negative</value><value></value></values>
+</parameters>
+
+<example keyword="Example:">{password=wrongPassword, username=tomsmith}</example>
+<beforeSystemScenarioSteps>
+<step outcome="successful">com.automation.hooks.Hooks.beforeScenario()</step>
+</beforeSystemScenarioSteps>
+<beforeUserScenarioSteps>
+</beforeUserScenarioSteps>
+<steps>
+<step outcome="successful">Given user navigates to login page</step>
+<step outcome="successful">When user enters username &quot;tomsmith&quot; and password &quot;SuperSecretPassword!&quot;</step>
+<step outcome="successful">And user clicks on login button</step>
+<step outcome="pending" keyword="PENDING">Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login<pendingMethod></pendingMethod></step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">Given user navigates to login page</step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">When user enters username &quot;<parameter>tomsmith</parameter>&quot; and password &quot;<parameter>wrongPassword</parameter>&quot;</step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">And user clicks on login button</step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">Then user should see login error</step>
+</steps>
+<afterUserScenarioSteps>
+</afterUserScenarioSteps>
+<afterSystemScenarioSteps>
+<step outcome="successful">com.automation.hooks.Hooks.afterScenarioFailure()</step>
+<step outcome="successful">com.automation.hooks.Hooks.afterScenario()</step>
+</afterSystemScenarioSteps>
+
+<example keyword="Example:">{password=SuperSecretPassword!, username=wrongUser}</example>
+<beforeSystemScenarioSteps>
+<step outcome="successful">com.automation.hooks.Hooks.beforeScenario()</step>
+</beforeSystemScenarioSteps>
+<beforeUserScenarioSteps>
+</beforeUserScenarioSteps>
+<steps>
+<step outcome="successful">Given user navigates to login page</step>
+<step outcome="successful">When user enters username &quot;tomsmith&quot; and password &quot;SuperSecretPassword!&quot;</step>
+<step outcome="successful">And user clicks on login button</step>
+<step outcome="pending" keyword="PENDING">Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login<pendingMethod></pendingMethod></step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">Given user navigates to login page</step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">When user enters username &quot;<parameter>wrongUser</parameter>&quot; and password &quot;<parameter>SuperSecretPassword!</parameter>&quot;</step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">And user clicks on login button</step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">Then user should see login error</step>
+</steps>
+<afterUserScenarioSteps>
+</afterUserScenarioSteps>
+<afterSystemScenarioSteps>
+<step outcome="successful">com.automation.hooks.Hooks.afterScenarioFailure()</step>
+<step outcome="successful">com.automation.hooks.Hooks.afterScenario()</step>
+</afterSystemScenarioSteps>
+
+<example keyword="Example:">{password=, username=@smoke @negative}</example>
+<beforeSystemScenarioSteps>
+<step outcome="successful">com.automation.hooks.Hooks.beforeScenario()</step>
+</beforeSystemScenarioSteps>
+<beforeUserScenarioSteps>
+</beforeUserScenarioSteps>
+<steps>
+<step outcome="successful">Given user navigates to login page</step>
+<step outcome="successful">When user enters username &quot;tomsmith&quot; and password &quot;SuperSecretPassword!&quot;</step>
+<step outcome="successful">And user clicks on login button</step>
+<step outcome="pending" keyword="PENDING">Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login<pendingMethod></pendingMethod></step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">Given user navigates to login page</step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">When user enters username &quot;<parameter>@smoke @negative</parameter>&quot; and password &quot;<parameter></parameter>&quot;</step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">And user clicks on login button</step>
+<step outcome="notPerformed" keyword="NOT PERFORMED">Then user should see login error</step>
+</steps>
+<afterUserScenarioSteps>
+</afterUserScenarioSteps>
+<afterSystemScenarioSteps>
+<step outcome="successful">com.automation.hooks.Hooks.afterScenarioFailure()</step>
+<step outcome="successful">com.automation.hooks.Hooks.afterScenario()</step>
+</afterSystemScenarioSteps>
+</examples>
+<timing phase="start">1771242028871</timing>
+<timing phase="end">1771242056920</timing>
+</scenario>
+<scenario id="98ad7e2d-e016-43c8-8623-d9b6946d0b86" keyword="Scenario:" title="Empty Credentials">
+<beforeSystemScenarioSteps>
+<step outcome="successful">com.automation.hooks.Hooks.beforeScenario()</step>
+</beforeSystemScenarioSteps>
+<beforeUserScenarioSteps>
+</beforeUserScenarioSteps>
+<steps>
+<step outcome="successful">Given user navigates to login page</step>
+<step outcome="successful">When user clicks on login button</step>
+<step outcome="successful">Then user should see login error</step>
+</steps>
+<afterUserScenarioSteps>
+</afterUserScenarioSteps>
+<afterSystemScenarioSteps>
+<step outcome="successful">com.automation.hooks.Hooks.afterScenario()</step>
+</afterSystemScenarioSteps>
+<timing phase="start">1771242056921</timing>
+<timing phase="end">1771242064341</timing>
+</scenario>
+<afterUserStorySteps>
+</afterUserStorySteps>
+<afterSystemStorySteps>
+</afterSystemStorySteps>
+</story>

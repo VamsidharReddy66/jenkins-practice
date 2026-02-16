@@ -1,0 +1,127 @@
+Feature: Login Feature
+
+@smoke @critical @positive
+(stories/login.story)
+BeforeSystemStorySteps
+
+BeforeUserStorySteps
+
+Scenario: Valid Login
+Examples:
+Given user navigates to login page
+When user enters username "tomsmith" and password "SuperSecretPassword!"
+And user clicks on login button
+Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login
+Given user navigates to login page
+When user enters username "<username>" and password "<password>"
+And user clicks on login button
+Then user should see login error
+
+|username|password|
+|tomsmith|wrongPassword|
+|wrongUser|SuperSecretPassword!|
+|@smoke @negative||
+
+Example: {password=wrongPassword, username=tomsmith}
+BeforeSystemScenarioSteps
+com.automation.hooks.Hooks.beforeScenario()
+
+BeforeUserScenarioSteps
+
+Given user navigates to login page
+When user enters username "tomsmith" and password "SuperSecretPassword!"
+And user clicks on login button
+Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login (PENDING)
+(null)
+Given user navigates to login page (NOT PERFORMED)
+When user enters username "tomsmith" and password "wrongPassword" (NOT PERFORMED)
+And user clicks on login button (NOT PERFORMED)
+Then user should see login error (NOT PERFORMED)
+AfterUserScenarioSteps
+
+AfterSystemScenarioSteps
+com.automation.hooks.Hooks.afterScenarioFailure()
+com.automation.hooks.Hooks.afterScenario()
+
+
+Example: {password=SuperSecretPassword!, username=wrongUser}
+BeforeSystemScenarioSteps
+com.automation.hooks.Hooks.beforeScenario()
+
+BeforeUserScenarioSteps
+
+Given user navigates to login page
+When user enters username "tomsmith" and password "SuperSecretPassword!"
+And user clicks on login button
+Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login (PENDING)
+(null)
+Given user navigates to login page (NOT PERFORMED)
+When user enters username "wrongUser" and password "SuperSecretPassword!" (NOT PERFORMED)
+And user clicks on login button (NOT PERFORMED)
+Then user should see login error (NOT PERFORMED)
+AfterUserScenarioSteps
+
+AfterSystemScenarioSteps
+com.automation.hooks.Hooks.afterScenarioFailure()
+com.automation.hooks.Hooks.afterScenario()
+
+
+Example: {password=, username=@smoke @negative}
+BeforeSystemScenarioSteps
+com.automation.hooks.Hooks.beforeScenario()
+
+BeforeUserScenarioSteps
+
+Given user navigates to login page
+When user enters username "tomsmith" and password "SuperSecretPassword!"
+And user clicks on login button
+Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login (PENDING)
+(null)
+Given user navigates to login page (NOT PERFORMED)
+When user enters username "@smoke @negative" and password "" (NOT PERFORMED)
+And user clicks on login button (NOT PERFORMED)
+Then user should see login error (NOT PERFORMED)
+AfterUserScenarioSteps
+
+AfterSystemScenarioSteps
+com.automation.hooks.Hooks.afterScenarioFailure()
+com.automation.hooks.Hooks.afterScenario()
+
+
+
+Scenario: Empty Credentials
+BeforeSystemScenarioSteps
+com.automation.hooks.Hooks.beforeScenario()
+
+BeforeUserScenarioSteps
+
+Given user navigates to login page
+When user clicks on login button
+Then user should see login error
+AfterUserScenarioSteps
+
+AfterSystemScenarioSteps
+com.automation.hooks.Hooks.afterScenario()
+
+
+AfterUserStorySteps
+
+AfterSystemStorySteps
+
+

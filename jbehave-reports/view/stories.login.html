@@ -1,0 +1,181 @@
+<html>
+<head>
+<title>stories.login</title>
+<style type="text/css" media="all">
+@import url( "./style/jbehave-core.css" );
+</style>
+</head>
+<body>
+<div id="09d21479-5c32-4afb-a3aa-a99064098662" class="story">
+<h1>Feature: Login Feature
+
+@smoke @critical @positive</h1>
+<div class="path">stories/login.story</div>
+<div class="beforeSystemStorySteps">
+</div>
+<div class="beforeUserStorySteps">
+</div>
+<div id="556f54b2-88b8-48eb-be8a-a6ee82263dab" class="scenario">
+<h2>Scenario: Valid Login</h2>
+<div class="examples">
+<h3>Examples:</h3>
+<div class="step">Given user navigates to login page</div>
+<div class="step">When user enters username &quot;tomsmith&quot; and password &quot;SuperSecretPassword!&quot;</div>
+<div class="step">And user clicks on login button</div>
+<div class="step">Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login</div>
+<div class="step">Given user navigates to login page</div>
+<div class="step">When user enters username &quot;&lt;username&gt;&quot; and password &quot;&lt;password&gt;&quot;</div>
+<div class="step">And user clicks on login button</div>
+<div class="step">Then user should see login error</div>
+<table>
+<thead>
+<tr>
+<th>username</th><th>password</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>tomsmith</td><td>wrongPassword</td></tr>
+<tr>
+<td>wrongUser</td><td>SuperSecretPassword!</td></tr>
+<tr>
+<td>@smoke @negative</td><td></td></tr>
+</tbody>
+</table>
+
+<h3 class="example">Example: {password=wrongPassword, username=tomsmith}</h3>
+<div class="beforeSystemScenarioSteps">
+<div class="step successful">com.automation.hooks.Hooks.beforeScenario()</div>
+</div>
+<div class="beforeUserScenarioSteps">
+</div>
+<div class="steps">
+<div class="step successful">Given user navigates to login page</div>
+<div class="step successful">When user enters username &quot;tomsmith&quot; and password &quot;SuperSecretPassword!&quot;</div>
+<div class="step successful">And user clicks on login button</div>
+<div class="step pending">Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login <span class="keyword pending">(PENDING)</span><pre class="pending"></pre></div>
+<div class="step notPerformed">Given user navigates to login page <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+<div class="step notPerformed">When user enters username &quot;<span class="step parameter">tomsmith</span>&quot; and password &quot;<span class="step parameter">wrongPassword</span>&quot; <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+<div class="step notPerformed">And user clicks on login button <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+<div class="step notPerformed">Then user should see login error <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+</div>
+<div class="afterUserScenarioSteps">
+</div>
+<div class="afterSystemScenarioSteps">
+<div class="step successful">com.automation.hooks.Hooks.afterScenarioFailure()</div>
+<div class="step successful">com.automation.hooks.Hooks.afterScenario()</div>
+</div>
+
+<h3 class="example">Example: {password=SuperSecretPassword!, username=wrongUser}</h3>
+<div class="beforeSystemScenarioSteps">
+<div class="step successful">com.automation.hooks.Hooks.beforeScenario()</div>
+</div>
+<div class="beforeUserScenarioSteps">
+</div>
+<div class="steps">
+<div class="step successful">Given user navigates to login page</div>
+<div class="step successful">When user enters username &quot;tomsmith&quot; and password &quot;SuperSecretPassword!&quot;</div>
+<div class="step successful">And user clicks on login button</div>
+<div class="step pending">Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login <span class="keyword pending">(PENDING)</span><pre class="pending"></pre></div>
+<div class="step notPerformed">Given user navigates to login page <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+<div class="step notPerformed">When user enters username &quot;<span class="step parameter">wrongUser</span>&quot; and password &quot;<span class="step parameter">SuperSecretPassword!</span>&quot; <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+<div class="step notPerformed">And user clicks on login button <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+<div class="step notPerformed">Then user should see login error <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+</div>
+<div class="afterUserScenarioSteps">
+</div>
+<div class="afterSystemScenarioSteps">
+<div class="step successful">com.automation.hooks.Hooks.afterScenarioFailure()</div>
+<div class="step successful">com.automation.hooks.Hooks.afterScenario()</div>
+</div>
+
+<h3 class="example">Example: {password=, username=@smoke @negative}</h3>
+<div class="beforeSystemScenarioSteps">
+<div class="step successful">com.automation.hooks.Hooks.beforeScenario()</div>
+</div>
+<div class="beforeUserScenarioSteps">
+</div>
+<div class="steps">
+<div class="step successful">Given user navigates to login page</div>
+<div class="step successful">When user enters username &quot;tomsmith&quot; and password &quot;SuperSecretPassword!&quot;</div>
+<div class="step successful">And user clicks on login button</div>
+<div class="step pending">Then user should see dashboard
+
+
+@regression @negative
+Scenario Outline: Invalid Login <span class="keyword pending">(PENDING)</span><pre class="pending"></pre></div>
+<div class="step notPerformed">Given user navigates to login page <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+<div class="step notPerformed">When user enters username &quot;<span class="step parameter">@smoke @negative</span>&quot; and password &quot;<span class="step parameter"></span>&quot; <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+<div class="step notPerformed">And user clicks on login button <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+<div class="step notPerformed">Then user should see login error <span class="keyword notPerformed">(NOT PERFORMED)</span></div>
+</div>
+<div class="afterUserScenarioSteps">
+</div>
+<div class="afterSystemScenarioSteps">
+<div class="step successful">com.automation.hooks.Hooks.afterScenarioFailure()</div>
+<div class="step successful">com.automation.hooks.Hooks.afterScenario()</div>
+</div>
+</div>
+<h3>start 1771242028871</h3>
+<h3>end 1771242056920</h3>
+</div>
+<div id="98ad7e2d-e016-43c8-8623-d9b6946d0b86" class="scenario">
+<h2>Scenario: Empty Credentials</h2>
+<div class="beforeSystemScenarioSteps">
+<div class="step successful">com.automation.hooks.Hooks.beforeScenario()</div>
+</div>
+<div class="beforeUserScenarioSteps">
+</div>
+<div class="steps">
+<div class="step successful">Given user navigates to login page</div>
+<div class="step successful">When user clicks on login button</div>
+<div class="step successful">Then user should see login error</div>
+</div>
+<div class="afterUserScenarioSteps">
+</div>
+<div class="afterSystemScenarioSteps">
+<div class="step successful">com.automation.hooks.Hooks.afterScenario()</div>
+</div>
+<h3>start 1771242056921</h3>
+<h3>end 1771242064341</h3>
+</div>
+<div class="afterUserStorySteps">
+</div>
+<div class="afterSystemStorySteps">
+</div>
+</div>
+
+</body>
+<!--  SyntaxHighlighter resources:  should be included at end of body -->
+<link rel="stylesheet" type="text/css" href="./style/sh-3.0.83/shCore.css"/>
+<link rel="stylesheet" type="text/css" href="./style/sh-3.0.83/shThemeRDark.css"/>
+<script language="javascript" src="./js/sh-3.0.83/shCore.js"></script>
+<script language="javascript" src="./js/sh-3.0.83/shBrushBash.js"></script>
+<script language="javascript" src="./js/sh-3.0.83/shBrushCss.js"></script>
+<script language="javascript" src="./js/sh-3.0.83/shBrushDiff.js"></script>
+<script language="javascript" src="./js/sh-3.0.83/shBrushGroovy.js"></script>
+<script language="javascript" src="./js/sh-3.0.83/shBrushJava.js"></script>
+<script language="javascript" src="./js/sh-3.0.83/shBrushJScript.js"></script>
+<script language="javascript" src="./js/sh-3.0.83/shBrushPlain.js"></script>
+<script language="javascript" src="./js/sh-3.0.83/shBrushPython.js"></script>
+<script language="javascript" src="./js/sh-3.0.83/shBrushRuby.js"></script>
+<script language="javascript" src="./js/sh-3.0.83/shBrushScala.js"></script>
+<script language="javascript" src="./js/sh-3.0.83/shBrushXml.js"></script>
+<script language="javascript" src="./js/shBrushBdd.js"></script>
+<script type="text/javascript">
+    SyntaxHighlighter.defaults['gutter'] = false;
+    SyntaxHighlighter.defaults['toolbar'] = false;    
+    SyntaxHighlighter.all();
+</script>
+</html>
