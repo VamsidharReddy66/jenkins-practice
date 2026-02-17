@@ -78,9 +78,10 @@ public class TestRunner extends JupiterStories {
     @Override
     public List<String> storyPaths() {
         return new StoryFinder().findPaths(
-                "src/test/resources/stories",
+                "src/test/resources",
                 List.of("**/*.story"),
                 null
         );
     }
+
 }
